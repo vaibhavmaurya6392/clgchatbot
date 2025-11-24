@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Career Guidance Chatbot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Career Guidance Chatbot</h1>
+    <div id="chat" class="chat"></div>
+
+    <form id="chatForm" class="input-area" onsubmit="return sendMessage();">
+      <input id="message" autocomplete="off" placeholder="Ask about internships, skills, resumes, branches..." />
+      <button type="submit">Send</button>
+    </form>
+
+    <details class="help"><summary>How this works</summary>
+      <p>This project includes a front-end (HTML/CSS/JS) that sends the user message to a backend. Two backend options are included:</p>
+      <ol>
+        <li><b>C CGI:</b> <code>bot.cgi</code> compiled from <code>bot.c</code> and installed in your webserver's cgi-bin. The frontend will try to call <code>/cgi-bin/bot.cgi</code>.</li>
+        <li><b>Client-side fallback:</b> if the fetch to the C backend fails (not deployed), the page will use a built-in JavaScript bot that mirrors the C logic.</li>
+      </ol>
+    </details>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
